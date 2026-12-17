@@ -4,7 +4,7 @@ Tradução para Português (Brasil) do **Blue Archive** (versão global/Steam, a
 
 ## Status
 
-Pacote v0.1.0 (17/12/2026): 275.373 strings no dicionário EN -> PT-BR. O aplicador traduz os campos das tabelas de localização dentro do `ExcelDB.db` do próprio jogador - 337.075 campos em 17 tabelas na build validada - e confere cada campo por releitura antes de concluir. A tradução é parcial por desenho: string sem tradução fica em inglês.
+Pacote v0.1.1 (17/12/2026): 275.373 strings no dicionário EN -> PT-BR. O aplicador traduz os campos das tabelas de localização dentro do `ExcelDB.db` do próprio jogador - 337.075 campos em 17 tabelas na build validada - e confere cada campo por releitura antes de concluir. Depois do patch, o CRC32 do banco é fechado no valor que o `TableCatalog.bytes` do jogo espera, para o jogo não acusar cliente anormal. A tradução é parcial por desenho: string sem tradução fica em inglês.
 
 ## Como instalar
 
