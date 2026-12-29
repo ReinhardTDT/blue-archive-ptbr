@@ -68,7 +68,7 @@ Textos extraídos do `ExcelDB.db` (SQLCipher) do jogo e traduzidos de inglês pa
 
 Arte oficial do jogo.
 
-<p align="center"><img src="./assets/header.jpg" alt="Blue Archive — arte oficial" /></p>
+<p align="center"><img src="./assets/library-hero.jpg" alt="Blue Archive — arte oficial" /></p>
 
 ## 08 / SUPORTE, DOAÇÃO E DIREITOS
 
